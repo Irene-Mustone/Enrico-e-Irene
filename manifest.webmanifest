@@ -1,0 +1,17 @@
+{
+  "name": "Enrico & Irene · Matrimonio",
+  "short_name": "Enrico & Irene",
+  "description": "Partecipazione di matrimonio — 7 maggio 2027",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "it",
+  "background_color": "#0E5E6A",
+  "theme_color": "#0E5E6A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

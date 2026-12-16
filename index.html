@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enrico & Irene · 7 maggio 2027</title>
+<meta name="description" content="Partecipazione di matrimonio di Enrico ed Irene, 7 maggio 2027, Voliera Reale di Ternate.">
+<meta name="theme-color" content="#0E5E6A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Enrico & Irene">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ottanio:#0E5E6A; --ottanio-d:#0A464F; --sea:#BFDCD2; --sea-l:#E6F1EC;
+  --oro:#C3A15F; --champ:#EBDDBE; --bianco:#FFFFFF; --ink:#12353B;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:
+  radial-gradient(900px 500px at 10% -5%,var(--sea-l),transparent 60%),
+  radial-gradient(700px 500px at 100% 20%,#F6EFDD,transparent 60%),#fff;
+  line-height:1.6;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+
+/* ===== BUSTA ===== */
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:
+  radial-gradient(circle at 50% 40%,#16727F,var(--ottanio) 60%,var(--ottanio-d));transition:opacity .9s ease,visibility .9s;padding:20px}
+#intro.gone{opacity:0;visibility:hidden}
+.stage{display:flex;flex-direction:column;align-items:center;gap:34px;color:#fff;text-align:center}
+.hint{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--champ);transition:opacity .4s}
+.open .hint{opacity:0}
+.env{position:relative;width:min(86vw,340px);aspect-ratio:3/2;perspective:1200px;border:0;background:none;cursor:pointer;margin-top:90px}
+.env .back{position:absolute;inset:0;background:var(--sea);border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.card{position:absolute;left:6%;right:6%;top:6%;bottom:6%;background:#fff;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  color:var(--ottanio);transition:transform 1s cubic-bezier(.3,.7,.2,1) .7s;z-index:2;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+.card b{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,6vw,1.8rem);letter-spacing:.02em}
+.card small{font-size:.7rem;letter-spacing:.25em;color:var(--oro)}
+.open .card{transform:translateY(-72%)}
+.front{position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:linear-gradient(to top right,transparent 49.5%,#A9CDC0 50%) left/50% 100% no-repeat,
+             linear-gradient(to top left,transparent 49.5%,#A9CDC0 50%) right/50% 100% no-repeat,
+             linear-gradient(#B5D6CA,#B5D6CA) bottom/100% 55% no-repeat;
+  clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:6px}
+.front::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#B2D4C8 0 0);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);opacity:.0}
+.flap{position:absolute;left:0;right:0;top:0;height:58%;background:#C9E4DA;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease,z-index 0s .4s;z-index:4;border-radius:6px 6px 0 0}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.seal{position:absolute;left:50%;top:48%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;z-index:5;
+  background:radial-gradient(circle at 35% 30%,#E8D3A3,var(--oro));color:#fff;font-family:var(--serif);font-size:1.05rem;font-weight:600;display:grid;place-items:center;
+  box-shadow:0 4px 10px rgba(0,0,0,.25);transition:opacity .3s}
+.open .seal{opacity:0}
+
+/* ===== SITO ===== */
+main{max-width:720px;margin:0 auto;padding:0 20px 80px}
+.hero{min-height:92svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;position:relative}
+.hero .pre{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--oro)}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(3.2rem,15vw,6.2rem);line-height:.95;color:var(--ottanio);letter-spacing:-.01em}
+h1 span{display:block;font-style:italic;font-weight:400;font-size:.5em;color:var(--oro);margin:.12em 0}
+.date{margin-top:18px;font-size:1.05rem;letter-spacing:.08em}
+.date b{font-weight:500}
+.count{display:flex;gap:10px;margin-top:22px}
+.count div{min-width:68px;padding:10px 6px;background:rgba(255,255,255,.7);border:1px solid var(--champ);border-radius:14px}
+.count strong{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:500;color:var(--ottanio);line-height:1}
+.count small{font-size:.68rem;letter-spacing:.12em;color:#5c7a7e}
+.scroll{position:absolute;bottom:18px;font-size:.8rem;color:var(--ottanio);text-decoration:none;opacity:.7}
+
+.sheet{position:relative;background:var(--bianco);border-radius:6px;padding:34px 26px 28px;margin:34px 0;
+  box-shadow:0 1px 2px rgba(14,94,106,.08),0 14px 34px -12px rgba(14,94,106,.28);border-top:3px solid var(--oro)}
+.sheet:nth-of-type(odd){transform:rotate(-.9deg)}
+.sheet:nth-of-type(even){transform:rotate(.8deg)}
+.sheet::before{content:"";position:absolute;top:-14px;left:50%;width:92px;height:26px;margin-left:-46px;transform:rotate(-3deg);
+  background:rgba(191,220,210,.85);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.sheet.teal{background:var(--ottanio);color:#fff;border-top-color:var(--champ)}
+.sheet.teal h2,.sheet.teal .lead{color:#fff}
+.sheet.teal::before{background:rgba(235,221,190,.85)}
+h2{font-family:var(--serif);font-weight:500;font-size:2.1rem;color:var(--ottanio);line-height:1.1;margin-bottom:12px}
+.lead{font-family:var(--serif);font-size:1.4rem;line-height:1.35}
+p+p{margin-top:10px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font:400 .95rem var(--sans);text-decoration:none;cursor:pointer;border:1px solid var(--ottanio);background:var(--ottanio);color:#fff;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ottanio)}
+.teal .btn{background:var(--champ);border-color:var(--champ);color:var(--ottanio-d)}
+.teal .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.map{margin-top:18px;border-radius:12px;overflow:hidden;border:1px solid var(--sea);aspect-ratio:16/10;background:var(--sea-l)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+table{width:100%;border-collapse:collapse;margin-top:6px}
+td{padding:12px 4px;border-bottom:1px dashed var(--sea)}
+td:first-child{font-family:var(--serif);font-size:1.35rem;color:var(--oro);width:5.2rem;font-weight:600}
+tr:last-child td{border:0}
+.soon{margin-top:14px;padding:14px;border:1px dashed var(--oro);border-radius:10px;background:#FBF7EC;font-size:.95rem}
+.pay{display:grid;gap:12px;margin-top:16px}
+.pay[hidden]{display:none}
+.pay code{display:block;padding:10px 12px;background:var(--sea-l);border-radius:8px;word-break:break-all;font-size:.9rem}
+.pay img{width:140px;height:140px;border-radius:10px;background:#fff;padding:6px}
+footer{text-align:center;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--ottanio);padding:30px 0 10px}
+footer small{display:block;font:300 .8rem var(--sans);color:#6b8488;margin-top:8px}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div id="intro" role="dialog" aria-label="Invito di matrimonio">
+  <div class="stage" id="stage">
+    <p class="hint">Hai ricevuto una partecipazione</p>
+    <button class="env" id="env" aria-label="Apri la busta">
+      <span class="back"></span>
+      <span class="card"><small>SAVE THE DATE</small><b>Enrico &amp; Irene</b><small>7 · 5 · 2027</small></span>
+      <span class="front"></span>
+      <span class="flap"></span>
+      <span class="seal">E&amp;I</span>
+    </button>
+  </div>
+</div>
+
+<main>
+  <section class="hero">
+    <p class="pre">Vi invitiamo al nostro matrimonio</p>
+    <h1>Enrico<span>&amp;</span>Irene</h1>
+    <p class="date"><b>Venerdì 7 maggio 2027</b> · ore 11:30</p>
+    <div class="count" id="count" aria-live="off"></div>
+    <a class="scroll" href="#dove">scorri ↓</a>
+  </section>
+
+  <section class="sheet" id="dove">
+    <h2>Dove</h2>
+    <p class="lead">Voliera Reale di Ternate</p>
+    <p>Ternate (VA) · Lago di Varano</p>
+    <div class="map"><iframe title="Mappa Voliera Reale di Ternate" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=Voliera%20Reale%20Ternate&z=14&output=embed"></iframe></div>
+    <div class="btns">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Voliera+Reale+Ternate">Apri in Google Maps</a>
+      <a class="btn ghost" href="#" id="ics">Aggiungi al calendario</a>
+    </div>
+  </section>
+
+  <section class="sheet" id="orari">
+    <h2>Programma</h2>
+    <table id="prog"></table>
+  </section>
+
+  <section class="sheet teal" id="rsvp">
+    <h2>Conferma la tua presenza</h2>
+    <p class="lead">Ci farebbe tanto piacere averti con noi.</p>
+    <p>Ti chiediamo di confermare entro il <b>28 ottobre</b>, indicandoci eventuali intolleranze o allergie.</p>
+    <div class="btns">
+      <a class="btn" id="wa" href="#">Conferma su WhatsApp</a>
+      <a class="btn ghost" id="mail" href="#">Scrivici una mail</a>
+    </div>
+  </section>
+
+  <section class="sheet" id="regalo">
+    <h2>Lista nozze</h2>
+    <p>Il regalo più bello è averti con noi. Se vorrai farci un pensiero, troverai qui tutte le indicazioni.</p>
+    <div class="soon" id="soon">Le informazioni arriveranno presto.</div>
+    <div class="pay" id="pay" hidden>
+      <div id="listaLink"></div>
+      <div><small>IBAN</small><code id="iban"></code><div class="btns"><button class="btn ghost" id="copy">Copia IBAN</button></div></div>
+      <div id="qrs" class="btns"></div>
+    </div>
+  </section>
+
+  <footer>Con affetto, Enrico &amp; Irene<small>7 maggio 2027</small></footer>
+</main>
+
+<script>
+/* ====== DA MODIFICARE ====== */
+const CONFIG = {
+  whatsapp: "39XXXXXXXXXX",          // numero con prefisso, senza + (es. 393331234567)
+  email: "tuaemail@esempio.it",
+  programma: [                        // tabella oraria: aggiungi o togli righe
+    ["11:30", "Accoglienza degli ospiti"],
+    ["—", "Il programma completo sarà pubblicato qui a breve"]
+  ],
+  // Quando pronti, compila e il blocco "Lista nozze" si attiva da solo:
+  lista: { iban: "", intestatario: "", linkLista: "", revolutQR: "", paypalQR: "" }
+};
+/* =========================== */
+
+const $ = s => document.querySelector(s);
+const intro = $('#intro'), env = $('#env');
+function openEnvelope(){
+  if(intro.classList.contains('open')) return;
+  intro.classList.add('open'); $('#stage').classList.add('open');
+  try{sessionStorage.setItem('opened','1')}catch(e){}
+  setTimeout(()=>intro.classList.add('gone'),2300);
+}
+env.addEventListener('click',openEnvelope);
+try{ if(sessionStorage.getItem('opened')) {intro.classList.add('gone')} }catch(e){}
+
+// Countdown
+const target = new Date('2027-05-07T11:30:00+02:00');
+function tick(){
+  let d = target - new Date();
+  if(d<0){ $('#count').innerHTML=''; return }
+  const g=Math.floor(d/864e5), o=Math.floor(d%864e5/36e5), m=Math.floor(d%36e5/6e4);
+  $('#count').innerHTML=[[g,'giorni'],[o,'ore'],[m,'minuti']].map(([n,l])=>`<div><strong>${n}</strong><small>${l}</small></div>`).join('');
+}
+tick(); setInterval(tick,30000);
+
+// Programma
+$('#prog').innerHTML = CONFIG.programma.map(([h,t])=>`<tr><td>${h}</td><td>${t}</td></tr>`).join('');
+
+// RSVP
+const msg = encodeURIComponent('Ciao Enrico e Irene! Confermo la mia presenza al matrimonio del 7 maggio 2027.\nNome: \nNumero di persone: \nIntolleranze/allergie: ');
+$('#wa').href = `https://wa.me/${CONFIG.whatsapp}?text=${msg}`;
+$('#mail').href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('Conferma partecipazione')}&body=${msg}`;
+
+// Calendario (.ics)
+$('#ics').addEventListener('click',e=>{
+  e.preventDefault();
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Matrimonio//IT','BEGIN:VEVENT','UID:matrimonio-20270507@enrico-irene',
+  'DTSTAMP:20260101T000000Z','DTSTART;TZID=Europe/Rome:20270507T113000','DTEND;TZID=Europe/Rome:20270507T180000',
+  'SUMMARY:Matrimonio di Enrico e Irene','LOCATION:Voliera Reale di Ternate (VA)','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'})); a.download='matrimonio-enrico-irene.ics'; a.click();
+});
+
+// Lista nozze
+(function(){
+  const L=CONFIG.lista; if(!(L.iban||L.linkLista||L.revolutQR||L.paypalQR)) return;
+  $('#soon').hidden=true; $('#pay').hidden=false;
+  if(L.linkLista) $('#listaLink').innerHTML=`<a class="btn" target="_blank" rel="noopener" href="${L.linkLista}">Vai alla lista nozze</a>`;
+  if(L.iban){ $('#iban').textContent=L.iban+(L.intestatario?' · '+L.intestatario:'');
+    $('#copy').onclick=()=>{navigator.clipboard.writeText(L.iban.replace(/\s/g,''));$('#copy').textContent='Copiato ✓'} }
+  else $('#iban').parentElement.hidden=true;
+  $('#qrs').innerHTML=[['Revolut',L.revolutQR],['PayPal',L.paypalQR]].filter(x=>x[1]).map(([n,s])=>`<figure><img src="${s}" alt="QR ${n}"><figcaption>${n}</figcaption></figure>`).join('');
+})();
+
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
